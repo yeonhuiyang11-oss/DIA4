@@ -1,10 +1,24 @@
 [
   {
-    "id": 1795851000,
-    "timestamp": 1795851000,
+    "id": 1795939200,
+    "timestamp": 1795939200,
+    "boss": "아즈모단",
+    "type": "world_boss",
+    "startTime": "2026-11-29T08:00:00.000Z",
+    "zone": [
+      {
+        "id": "fractured_peaks",
+        "name": "Fractured Peaks",
+        "boss": "Azmodan"
+      }
+    ]
+  },
+  {
+    "id": 1795951800,
+    "timestamp": 1795951800,
     "boss": "아즈모단,아바리스",
     "type": "world_boss",
-    "startTime": "2026-11-28T07:30:00.000Z",
+    "startTime": "2026-11-29T11:30:00.000Z",
     "zone": [
       {
         "id": "dry_steppes",
@@ -19,11 +33,11 @@
     ]
   },
   {
-    "id": 1795863600,
-    "timestamp": 1795863600,
+    "id": 1795964400,
+    "timestamp": 1795964400,
     "boss": "떠도는 죽음",
     "type": "world_boss",
-    "startTime": "2026-11-28T11:00:00.000Z",
+    "startTime": "2026-11-29T15:00:00.000Z",
     "zone": [
       {
         "id": "fractured_peaks",
@@ -33,11 +47,11 @@
     ]
   },
   {
-    "id": 1795876200,
-    "timestamp": 1795876200,
+    "id": 1795977000,
+    "timestamp": 1795977000,
     "boss": "떠도는 죽음",
     "type": "world_boss",
-    "startTime": "2026-11-28T14:30:00.000Z",
+    "startTime": "2026-11-29T18:30:00.000Z",
     "zone": [
       {
         "id": "scosglen",
@@ -47,11 +61,11 @@
     ]
   },
   {
-    "id": 1795888800,
-    "timestamp": 1795888800,
+    "id": 1795989600,
+    "timestamp": 1795989600,
     "boss": "아바리스",
     "type": "world_boss",
-    "startTime": "2026-11-28T18:00:00.000Z",
+    "startTime": "2026-11-29T22:00:00.000Z",
     "zone": [
       {
         "id": "kehjistan",
@@ -61,11 +75,11 @@
     ]
   },
   {
-    "id": 1795901400,
-    "timestamp": 1795901400,
+    "id": 1796002200,
+    "timestamp": 1796002200,
     "boss": "아바리스",
     "type": "world_boss",
-    "startTime": "2026-11-28T21:30:00.000Z",
+    "startTime": "2026-11-30T01:30:00.000Z",
     "zone": [
       {
         "id": "fractured_peaks",
@@ -80,11 +94,11 @@
     ]
   },
   {
-    "id": 1795914000,
-    "timestamp": 1795914000,
+    "id": 1796014800,
+    "timestamp": 1796014800,
     "boss": "아샤바,아바리스",
     "type": "world_boss",
-    "startTime": "2026-11-29T01:00:00.000Z",
+    "startTime": "2026-11-30T05:00:00.000Z",
     "zone": [
       {
         "id": "kehjistan",
@@ -99,30 +113,16 @@
     ]
   },
   {
-    "id": 1795926600,
-    "timestamp": 1795926600,
+    "id": 1796027400,
+    "timestamp": 1796027400,
     "boss": "아샤바",
     "type": "world_boss",
-    "startTime": "2026-11-29T04:30:00.000Z",
+    "startTime": "2026-11-30T08:30:00.000Z",
     "zone": [
       {
         "id": "scosglen",
         "name": "Scosglen",
         "boss": "Ashava"
-      }
-    ]
-  },
-  {
-    "id": 1795939200,
-    "timestamp": 1795939200,
-    "boss": "아즈모단",
-    "type": "world_boss",
-    "startTime": "2026-11-29T08:00:00.000Z",
-    "zone": [
-      {
-        "id": "fractured_peaks",
-        "name": "Fractured Peaks",
-        "boss": "Azmodan"
       }
     ]
   }
