@@ -1,66 +1,5 @@
 [
   {
-    "id": 1796342400,
-    "timestamp": 1796342400,
-    "boss": "아즈모단",
-    "type": "world_boss",
-    "startTime": "2026-12-04T00:00:00.000Z",
-    "zone": [
-      {
-        "id": "fractured_peaks",
-        "name": "Fractured Peaks",
-        "boss": "Azmodan"
-      }
-    ]
-  },
-  {
-    "id": 1796355000,
-    "timestamp": 1796355000,
-    "boss": "아즈모단,아바리스",
-    "type": "world_boss",
-    "startTime": "2026-12-04T03:30:00.000Z",
-    "zone": [
-      {
-        "id": "dry_steppes",
-        "name": "Dry Steppes",
-        "boss": "Azmodan"
-      },
-      {
-        "id": "nahantu",
-        "name": "Nahantu",
-        "boss": "Avarice"
-      }
-    ]
-  },
-  {
-    "id": 1796367600,
-    "timestamp": 1796367600,
-    "boss": "떠도는 죽음",
-    "type": "world_boss",
-    "startTime": "2026-12-04T07:00:00.000Z",
-    "zone": [
-      {
-        "id": "fractured_peaks",
-        "name": "Fractured Peaks",
-        "boss": "Wandering Death"
-      }
-    ]
-  },
-  {
-    "id": 1796380200,
-    "timestamp": 1796380200,
-    "boss": "떠도는 죽음",
-    "type": "world_boss",
-    "startTime": "2026-12-04T10:30:00.000Z",
-    "zone": [
-      {
-        "id": "scosglen",
-        "name": "Scosglen",
-        "boss": "Wandering Death"
-      }
-    ]
-  },
-  {
     "id": 1796392800,
     "timestamp": 1796392800,
     "boss": "아바리스",
@@ -123,6 +62,67 @@
         "id": "scosglen",
         "name": "Scosglen",
         "boss": "Ashava"
+      }
+    ]
+  },
+  {
+    "id": 1796443200,
+    "timestamp": 1796443200,
+    "boss": "아즈모단",
+    "type": "world_boss",
+    "startTime": "2026-12-05T04:00:00.000Z",
+    "zone": [
+      {
+        "id": "fractured_peaks",
+        "name": "Fractured Peaks",
+        "boss": "Azmodan"
+      }
+    ]
+  },
+  {
+    "id": 1796455800,
+    "timestamp": 1796455800,
+    "boss": "아즈모단,아바리스",
+    "type": "world_boss",
+    "startTime": "2026-12-05T07:30:00.000Z",
+    "zone": [
+      {
+        "id": "dry_steppes",
+        "name": "Dry Steppes",
+        "boss": "Azmodan"
+      },
+      {
+        "id": "nahantu",
+        "name": "Nahantu",
+        "boss": "Avarice"
+      }
+    ]
+  },
+  {
+    "id": 1796468400,
+    "timestamp": 1796468400,
+    "boss": "떠도는 죽음",
+    "type": "world_boss",
+    "startTime": "2026-12-05T11:00:00.000Z",
+    "zone": [
+      {
+        "id": "fractured_peaks",
+        "name": "Fractured Peaks",
+        "boss": "Wandering Death"
+      }
+    ]
+  },
+  {
+    "id": 1796481000,
+    "timestamp": 1796481000,
+    "boss": "떠도는 죽음",
+    "type": "world_boss",
+    "startTime": "2026-12-05T14:30:00.000Z",
+    "zone": [
+      {
+        "id": "scosglen",
+        "name": "Scosglen",
+        "boss": "Wandering Death"
       }
     ]
   }
