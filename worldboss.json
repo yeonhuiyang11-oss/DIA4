@@ -1,10 +1,10 @@
 [
   {
-    "id": 1798434000,
-    "timestamp": 1798434000,
+    "id": 1798534800,
+    "timestamp": 1798534800,
     "boss": "아샤바,아바리스",
     "type": "world_boss",
-    "startTime": "2026-12-28T05:00:00.000Z",
+    "startTime": "2026-12-29T09:00:00.000Z",
     "zone": [
       {
         "id": "kehjistan",
@@ -19,11 +19,11 @@
     ]
   },
   {
-    "id": 1798446600,
-    "timestamp": 1798446600,
+    "id": 1798547400,
+    "timestamp": 1798547400,
     "boss": "아샤바",
     "type": "world_boss",
-    "startTime": "2026-12-28T08:30:00.000Z",
+    "startTime": "2026-12-29T12:30:00.000Z",
     "zone": [
       {
         "id": "scosglen",
@@ -33,11 +33,11 @@
     ]
   },
   {
-    "id": 1798459200,
-    "timestamp": 1798459200,
+    "id": 1798560000,
+    "timestamp": 1798560000,
     "boss": "아즈모단",
     "type": "world_boss",
-    "startTime": "2026-12-28T12:00:00.000Z",
+    "startTime": "2026-12-29T16:00:00.000Z",
     "zone": [
       {
         "id": "fractured_peaks",
@@ -47,11 +47,11 @@
     ]
   },
   {
-    "id": 1798471800,
-    "timestamp": 1798471800,
+    "id": 1798572600,
+    "timestamp": 1798572600,
     "boss": "아즈모단,아바리스",
     "type": "world_boss",
-    "startTime": "2026-12-28T15:30:00.000Z",
+    "startTime": "2026-12-29T19:30:00.000Z",
     "zone": [
       {
         "id": "dry_steppes",
@@ -66,11 +66,11 @@
     ]
   },
   {
-    "id": 1798484400,
-    "timestamp": 1798484400,
+    "id": 1798585200,
+    "timestamp": 1798585200,
     "boss": "떠도는 죽음",
     "type": "world_boss",
-    "startTime": "2026-12-28T19:00:00.000Z",
+    "startTime": "2026-12-29T23:00:00.000Z",
     "zone": [
       {
         "id": "fractured_peaks",
@@ -80,11 +80,11 @@
     ]
   },
   {
-    "id": 1798497000,
-    "timestamp": 1798497000,
+    "id": 1798597800,
+    "timestamp": 1798597800,
     "boss": "떠도는 죽음",
     "type": "world_boss",
-    "startTime": "2026-12-28T22:30:00.000Z",
+    "startTime": "2026-12-30T02:30:00.000Z",
     "zone": [
       {
         "id": "scosglen",
@@ -94,11 +94,11 @@
     ]
   },
   {
-    "id": 1798509600,
-    "timestamp": 1798509600,
+    "id": 1798610400,
+    "timestamp": 1798610400,
     "boss": "아바리스",
     "type": "world_boss",
-    "startTime": "2026-12-29T02:00:00.000Z",
+    "startTime": "2026-12-30T06:00:00.000Z",
     "zone": [
       {
         "id": "kehjistan",
@@ -108,11 +108,11 @@
     ]
   },
   {
-    "id": 1798522200,
-    "timestamp": 1798522200,
+    "id": 1798623000,
+    "timestamp": 1798623000,
     "boss": "아바리스",
     "type": "world_boss",
-    "startTime": "2026-12-29T05:30:00.000Z",
+    "startTime": "2026-12-30T09:30:00.000Z",
     "zone": [
       {
         "id": "fractured_peaks",
