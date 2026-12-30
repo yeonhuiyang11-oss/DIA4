@@ -1,99 +1,5 @@
 [
   {
-    "id": 1798534800,
-    "timestamp": 1798534800,
-    "boss": "아샤바,아바리스",
-    "type": "world_boss",
-    "startTime": "2026-12-29T09:00:00.000Z",
-    "zone": [
-      {
-        "id": "kehjistan",
-        "name": "Kehjistan",
-        "boss": "Ashava"
-      },
-      {
-        "id": "nahantu",
-        "name": "Nahantu",
-        "boss": "Avarice"
-      }
-    ]
-  },
-  {
-    "id": 1798547400,
-    "timestamp": 1798547400,
-    "boss": "아샤바",
-    "type": "world_boss",
-    "startTime": "2026-12-29T12:30:00.000Z",
-    "zone": [
-      {
-        "id": "scosglen",
-        "name": "Scosglen",
-        "boss": "Ashava"
-      }
-    ]
-  },
-  {
-    "id": 1798560000,
-    "timestamp": 1798560000,
-    "boss": "아즈모단",
-    "type": "world_boss",
-    "startTime": "2026-12-29T16:00:00.000Z",
-    "zone": [
-      {
-        "id": "fractured_peaks",
-        "name": "Fractured Peaks",
-        "boss": "Azmodan"
-      }
-    ]
-  },
-  {
-    "id": 1798572600,
-    "timestamp": 1798572600,
-    "boss": "아즈모단,아바리스",
-    "type": "world_boss",
-    "startTime": "2026-12-29T19:30:00.000Z",
-    "zone": [
-      {
-        "id": "dry_steppes",
-        "name": "Dry Steppes",
-        "boss": "Azmodan"
-      },
-      {
-        "id": "nahantu",
-        "name": "Nahantu",
-        "boss": "Avarice"
-      }
-    ]
-  },
-  {
-    "id": 1798585200,
-    "timestamp": 1798585200,
-    "boss": "떠도는 죽음",
-    "type": "world_boss",
-    "startTime": "2026-12-29T23:00:00.000Z",
-    "zone": [
-      {
-        "id": "fractured_peaks",
-        "name": "Fractured Peaks",
-        "boss": "Wandering Death"
-      }
-    ]
-  },
-  {
-    "id": 1798597800,
-    "timestamp": 1798597800,
-    "boss": "떠도는 죽음",
-    "type": "world_boss",
-    "startTime": "2026-12-30T02:30:00.000Z",
-    "zone": [
-      {
-        "id": "scosglen",
-        "name": "Scosglen",
-        "boss": "Wandering Death"
-      }
-    ]
-  },
-  {
     "id": 1798610400,
     "timestamp": 1798610400,
     "boss": "아바리스",
@@ -123,6 +29,100 @@
         "id": "skovos",
         "name": "Skovos",
         "boss": "Avarice"
+      }
+    ]
+  },
+  {
+    "id": 1798635600,
+    "timestamp": 1798635600,
+    "boss": "아샤바,아바리스",
+    "type": "world_boss",
+    "startTime": "2026-12-30T13:00:00.000Z",
+    "zone": [
+      {
+        "id": "kehjistan",
+        "name": "Kehjistan",
+        "boss": "Ashava"
+      },
+      {
+        "id": "nahantu",
+        "name": "Nahantu",
+        "boss": "Avarice"
+      }
+    ]
+  },
+  {
+    "id": 1798648200,
+    "timestamp": 1798648200,
+    "boss": "아샤바",
+    "type": "world_boss",
+    "startTime": "2026-12-30T16:30:00.000Z",
+    "zone": [
+      {
+        "id": "scosglen",
+        "name": "Scosglen",
+        "boss": "Ashava"
+      }
+    ]
+  },
+  {
+    "id": 1798660800,
+    "timestamp": 1798660800,
+    "boss": "아즈모단",
+    "type": "world_boss",
+    "startTime": "2026-12-30T20:00:00.000Z",
+    "zone": [
+      {
+        "id": "fractured_peaks",
+        "name": "Fractured Peaks",
+        "boss": "Azmodan"
+      }
+    ]
+  },
+  {
+    "id": 1798673400,
+    "timestamp": 1798673400,
+    "boss": "아즈모단,아바리스",
+    "type": "world_boss",
+    "startTime": "2026-12-30T23:30:00.000Z",
+    "zone": [
+      {
+        "id": "dry_steppes",
+        "name": "Dry Steppes",
+        "boss": "Azmodan"
+      },
+      {
+        "id": "nahantu",
+        "name": "Nahantu",
+        "boss": "Avarice"
+      }
+    ]
+  },
+  {
+    "id": 1798686000,
+    "timestamp": 1798686000,
+    "boss": "떠도는 죽음",
+    "type": "world_boss",
+    "startTime": "2026-12-31T03:00:00.000Z",
+    "zone": [
+      {
+        "id": "fractured_peaks",
+        "name": "Fractured Peaks",
+        "boss": "Wandering Death"
+      }
+    ]
+  },
+  {
+    "id": 1798698600,
+    "timestamp": 1798698600,
+    "boss": "떠도는 죽음",
+    "type": "world_boss",
+    "startTime": "2026-12-31T06:30:00.000Z",
+    "zone": [
+      {
+        "id": "scosglen",
+        "name": "Scosglen",
+        "boss": "Wandering Death"
       }
     ]
   }
