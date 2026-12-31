@@ -1,10 +1,24 @@
 [
   {
-    "id": 1798610400,
-    "timestamp": 1798610400,
+    "id": 1798698600,
+    "timestamp": 1798698600,
+    "boss": "떠도는 죽음",
+    "type": "world_boss",
+    "startTime": "2026-12-31T06:30:00.000Z",
+    "zone": [
+      {
+        "id": "scosglen",
+        "name": "Scosglen",
+        "boss": "Wandering Death"
+      }
+    ]
+  },
+  {
+    "id": 1798711200,
+    "timestamp": 1798711200,
     "boss": "아바리스",
     "type": "world_boss",
-    "startTime": "2026-12-30T06:00:00.000Z",
+    "startTime": "2026-12-31T10:00:00.000Z",
     "zone": [
       {
         "id": "kehjistan",
@@ -14,11 +28,11 @@
     ]
   },
   {
-    "id": 1798623000,
-    "timestamp": 1798623000,
+    "id": 1798723800,
+    "timestamp": 1798723800,
     "boss": "아바리스",
     "type": "world_boss",
-    "startTime": "2026-12-30T09:30:00.000Z",
+    "startTime": "2026-12-31T13:30:00.000Z",
     "zone": [
       {
         "id": "fractured_peaks",
@@ -33,11 +47,11 @@
     ]
   },
   {
-    "id": 1798635600,
-    "timestamp": 1798635600,
+    "id": 1798736400,
+    "timestamp": 1798736400,
     "boss": "아샤바,아바리스",
     "type": "world_boss",
-    "startTime": "2026-12-30T13:00:00.000Z",
+    "startTime": "2026-12-31T17:00:00.000Z",
     "zone": [
       {
         "id": "kehjistan",
@@ -52,11 +66,11 @@
     ]
   },
   {
-    "id": 1798648200,
-    "timestamp": 1798648200,
+    "id": 1798749000,
+    "timestamp": 1798749000,
     "boss": "아샤바",
     "type": "world_boss",
-    "startTime": "2026-12-30T16:30:00.000Z",
+    "startTime": "2026-12-31T20:30:00.000Z",
     "zone": [
       {
         "id": "scosglen",
@@ -66,11 +80,11 @@
     ]
   },
   {
-    "id": 1798660800,
-    "timestamp": 1798660800,
+    "id": 1798761600,
+    "timestamp": 1798761600,
     "boss": "아즈모단",
     "type": "world_boss",
-    "startTime": "2026-12-30T20:00:00.000Z",
+    "startTime": "2027-01-01T00:00:00.000Z",
     "zone": [
       {
         "id": "fractured_peaks",
@@ -80,11 +94,11 @@
     ]
   },
   {
-    "id": 1798673400,
-    "timestamp": 1798673400,
+    "id": 1798774200,
+    "timestamp": 1798774200,
     "boss": "아즈모단,아바리스",
     "type": "world_boss",
-    "startTime": "2026-12-30T23:30:00.000Z",
+    "startTime": "2027-01-01T03:30:00.000Z",
     "zone": [
       {
         "id": "dry_steppes",
@@ -99,29 +113,15 @@
     ]
   },
   {
-    "id": 1798686000,
-    "timestamp": 1798686000,
+    "id": 1798786800,
+    "timestamp": 1798786800,
     "boss": "떠도는 죽음",
     "type": "world_boss",
-    "startTime": "2026-12-31T03:00:00.000Z",
+    "startTime": "2027-01-01T07:00:00.000Z",
     "zone": [
       {
         "id": "fractured_peaks",
         "name": "Fractured Peaks",
-        "boss": "Wandering Death"
-      }
-    ]
-  },
-  {
-    "id": 1798698600,
-    "timestamp": 1798698600,
-    "boss": "떠도는 죽음",
-    "type": "world_boss",
-    "startTime": "2026-12-31T06:30:00.000Z",
-    "zone": [
-      {
-        "id": "scosglen",
-        "name": "Scosglen",
         "boss": "Wandering Death"
       }
     ]
