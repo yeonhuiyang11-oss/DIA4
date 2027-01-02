@@ -1,113 +1,5 @@
 [
   {
-    "id": 1798786800,
-    "timestamp": 1798786800,
-    "boss": "떠도는 죽음",
-    "type": "world_boss",
-    "startTime": "2027-01-01T07:00:00.000Z",
-    "zone": [
-      {
-        "id": "fractured_peaks",
-        "name": "Fractured Peaks",
-        "boss": "Wandering Death"
-      }
-    ]
-  },
-  {
-    "id": 1798799400,
-    "timestamp": 1798799400,
-    "boss": "떠도는 죽음",
-    "type": "world_boss",
-    "startTime": "2027-01-01T10:30:00.000Z",
-    "zone": [
-      {
-        "id": "scosglen",
-        "name": "Scosglen",
-        "boss": "Wandering Death"
-      }
-    ]
-  },
-  {
-    "id": 1798812000,
-    "timestamp": 1798812000,
-    "boss": "아바리스",
-    "type": "world_boss",
-    "startTime": "2027-01-01T14:00:00.000Z",
-    "zone": [
-      {
-        "id": "kehjistan",
-        "name": "Kehjistan",
-        "boss": "Avarice"
-      }
-    ]
-  },
-  {
-    "id": 1798824600,
-    "timestamp": 1798824600,
-    "boss": "아바리스",
-    "type": "world_boss",
-    "startTime": "2027-01-01T17:30:00.000Z",
-    "zone": [
-      {
-        "id": "fractured_peaks",
-        "name": "Fractured Peaks",
-        "boss": "Avarice"
-      },
-      {
-        "id": "skovos",
-        "name": "Skovos",
-        "boss": "Avarice"
-      }
-    ]
-  },
-  {
-    "id": 1798837200,
-    "timestamp": 1798837200,
-    "boss": "아샤바,아바리스",
-    "type": "world_boss",
-    "startTime": "2027-01-01T21:00:00.000Z",
-    "zone": [
-      {
-        "id": "kehjistan",
-        "name": "Kehjistan",
-        "boss": "Ashava"
-      },
-      {
-        "id": "nahantu",
-        "name": "Nahantu",
-        "boss": "Avarice"
-      }
-    ]
-  },
-  {
-    "id": 1798849800,
-    "timestamp": 1798849800,
-    "boss": "아샤바",
-    "type": "world_boss",
-    "startTime": "2027-01-02T00:30:00.000Z",
-    "zone": [
-      {
-        "id": "scosglen",
-        "name": "Scosglen",
-        "boss": "Ashava"
-      }
-    ]
-  },
-  {
-    "id": 1798862400,
-    "timestamp": 1798862400,
-    "boss": "아즈모단",
-    "type": "world_boss",
-    "startTime": "2027-01-02T04:00:00.000Z",
-    "zone": [
-      {
-        "id": "fractured_peaks",
-        "name": "Fractured Peaks",
-        "boss": "Azmodan"
-      }
-    ]
-  },
-  {
     "id": 1798875000,
     "timestamp": 1798875000,
     "boss": "아즈모단,아바리스",
@@ -123,6 +15,114 @@
         "id": "nahantu",
         "name": "Nahantu",
         "boss": "Avarice"
+      }
+    ]
+  },
+  {
+    "id": 1798887600,
+    "timestamp": 1798887600,
+    "boss": "떠도는 죽음",
+    "type": "world_boss",
+    "startTime": "2027-01-02T11:00:00.000Z",
+    "zone": [
+      {
+        "id": "fractured_peaks",
+        "name": "Fractured Peaks",
+        "boss": "Wandering Death"
+      }
+    ]
+  },
+  {
+    "id": 1798900200,
+    "timestamp": 1798900200,
+    "boss": "떠도는 죽음",
+    "type": "world_boss",
+    "startTime": "2027-01-02T14:30:00.000Z",
+    "zone": [
+      {
+        "id": "scosglen",
+        "name": "Scosglen",
+        "boss": "Wandering Death"
+      }
+    ]
+  },
+  {
+    "id": 1798912800,
+    "timestamp": 1798912800,
+    "boss": "아바리스",
+    "type": "world_boss",
+    "startTime": "2027-01-02T18:00:00.000Z",
+    "zone": [
+      {
+        "id": "kehjistan",
+        "name": "Kehjistan",
+        "boss": "Avarice"
+      }
+    ]
+  },
+  {
+    "id": 1798925400,
+    "timestamp": 1798925400,
+    "boss": "아바리스",
+    "type": "world_boss",
+    "startTime": "2027-01-02T21:30:00.000Z",
+    "zone": [
+      {
+        "id": "fractured_peaks",
+        "name": "Fractured Peaks",
+        "boss": "Avarice"
+      },
+      {
+        "id": "skovos",
+        "name": "Skovos",
+        "boss": "Avarice"
+      }
+    ]
+  },
+  {
+    "id": 1798938000,
+    "timestamp": 1798938000,
+    "boss": "아샤바,아바리스",
+    "type": "world_boss",
+    "startTime": "2027-01-03T01:00:00.000Z",
+    "zone": [
+      {
+        "id": "kehjistan",
+        "name": "Kehjistan",
+        "boss": "Ashava"
+      },
+      {
+        "id": "nahantu",
+        "name": "Nahantu",
+        "boss": "Avarice"
+      }
+    ]
+  },
+  {
+    "id": 1798950600,
+    "timestamp": 1798950600,
+    "boss": "아샤바",
+    "type": "world_boss",
+    "startTime": "2027-01-03T04:30:00.000Z",
+    "zone": [
+      {
+        "id": "scosglen",
+        "name": "Scosglen",
+        "boss": "Ashava"
+      }
+    ]
+  },
+  {
+    "id": 1798963200,
+    "timestamp": 1798963200,
+    "boss": "아즈모단",
+    "type": "world_boss",
+    "startTime": "2027-01-03T08:00:00.000Z",
+    "zone": [
+      {
+        "id": "fractured_peaks",
+        "name": "Fractured Peaks",
+        "boss": "Azmodan"
       }
     ]
   }
